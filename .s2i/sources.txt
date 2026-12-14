@@ -1,1 +1,1 @@
-master upper-constraints https://opendev.org/openstack/requirements.git stable/2026.2 bbeadfcdd6cd8ac9abf888661d3fc65fa45c7480 -
+master upper-constraints https://opendev.org/openstack/requirements.git stable/2026.2 88d8d1034e3cac5f84c34672c74aa84712953e8b -
